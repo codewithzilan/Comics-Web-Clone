@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comics World</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- AOS Library CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css"/>
+
+    <!-- Main Stylesheet (for shared styles) -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+</head>
+
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <h2 class="preloader-title">Loading...</h2>
+        <div class="loader-dots">
+            <div class="dot1"></div>
+            <div class="dot2"></div>
+            <div class="dot3"></div>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <div id="navbar-container">
+        <nav class="navbar">
+            <div class="navbar-container container">
+                <a href="" class="nav-logo">COMICS WORLD</a>
+
+                <div class="nav-menu">
+                    <a href="" class="nav-link">Home</a>
+                    <a href="" class="nav-link">About</a>
+                    <a href="" class="nav-link">Gallery</a>
+                    <a href="" class="nav-link">Services</a>
+                    <a href="" class="nav-link">Blog</a>
+
+                    <a href="" class="comic-button btn-premium">
+                        <i data-lucide="log-in" class="btn-icon"></i>
+                        <span class="btn-text">Login</span>
+                        <span class="effect-text">
+                            <i data-lucide="arrow-right-circle"></i>
+                            Let's Go!
+                        </span>
+                    </a>
+                </div>
+
+                <!-- Container for Mobile Navigation Elements -->
+                <div class="mobile-nav-container">
+                    <!-- Animated Hamburger Button -->
+                    <button id="mobile-menu-button" class="mobile-menu-button" aria-label="Toggle Menu">
+                        <span class="hamburger-line"></span>
+                        <span class="hamburger-line"></span>
+                        <span class="hamburger-line"></span>
+                    </button>
+
+                    <!-- Fullscreen Mobile Menu Overlay -->
+                    <div id="mobile-menu" class="mobile-menu">
+                        <a href="" class="nav-link">Home</a>
+                        <a href="" class="nav-link">About</a>
+                        <a href="" class="nav-link">Gallery</a>
+                        <a href="" class="nav-link">Services</a>
+                        <a href="" class="nav-link">Blog</a>
+                        <a href="" class="nav-link">Contact</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </div>
+
+    <main>
+        <!-- Hero Carousel Section -->
+        <section class="hero-carousel-section">
+            <div class="hero-slider">
+                <!-- Slide 1 -->
+                <div class="hero-slide">
+                    <img src="https://raw.githubusercontent.com/farazc60/Project-Images/refs/heads/main/book%20publishing/comic%20book/crimson-comet-bg.png"
+                        class="hero-slide-bg">
+                    <div class="hero-slide-content">
+                        <div class="hero-slide-cover">
+                            <img src="https://raw.githubusercontent.com/farazc60/Project-Images/refs/heads/main/book%20publishing/comic%20book/crimson-comet.png"
+                                alt="Crimson Comet">
+                        </div>
+                        <div class="hero-slide-info">
+                            <h1>Crimson Comet</h1>
+                            <p>The city's legendary protector returns to face a new threat that looms over the
+                                metropolis. A must-read superhero saga!</p>
+                            <a href="" class="comic-button btn-yellow">Read The First Issue<span
+                                    class="effect-text">START!</span></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Slide 2 -->
+                <div class="hero-slide">
+                    <img src="https://raw.githubusercontent.com/farazc60/Project-Images/refs/heads/main/book%20publishing/comic%20book/galaxy-gliders-bg.png"
+                        class="hero-slide-bg">
+                    <div class="hero-slide-content">
+                        <div class="hero-slide-cover">
+                            <img src="https://raw.githubusercontent.com/farazc60/Project-Images/refs/heads/main/book%20publishing/comic%20book/galaxy-gliders.png"
+                                alt="Galaxy Gliders">
+                        </div>
+                        <div class="hero-slide-info">
+                            <h1>Galaxy Gliders</h1>
+                            <p>Journey across the cosmos with a ragtag crew of space surfers in this epic sci-fi
+                                adventure. New issue out now!</p>
+                            <a href="" class="comic-button btn-yellow">Explore The Series<span
+                                    class="effect-text">GO!</span></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-slider-controls">
+                <button class="hero-slider-btn prev-btn"><i data-lucide="arrow-left"></i></button>
+                <button class="hero-slider-btn next-btn"><i data-lucide="arrow-right"></i></button>
+            </div>
+        </section>
+
+        <!-- Latest Releases Section -->
+        <section class="latest-releases-section" data-aos="fade-up">
+            <div class="container">
+                <div class="section-title" data-aos="fade-down">
+                    <h2 class="text-dark">Latest Releases</h2>
+                    <p>Hot off the press! Check out the newest issues from your favorite creators.</p>
+                </div>
+                <div class="books-grid">
+                    <div class="book-card" data-aos="fade-up" data-aos-delay="100"><img
+                            src="https://raw.githubusercontent.com/farazc60/Project-Images/refs/heads/main/book%20publishing/comic%20book/cyber-souls.png"
+                            class="book-cover">
+                        <div class="book-info">
+                            <h3>Cyber Souls #4</h3><a href="" class="comic-button btn-small btn-green">Read
+                                Now</a>
+                        </div>
+                    </div>
+                    <div class="book-card" data-aos="fade-up" data-aos-delay="200"><img
+                            src="https://raw.githubusercontent.com/farazc60/Project-Images/refs/heads/main/book%20publishing/comic%20book/void-walker.png"
+                            class="book-cover">
+                        <div class="book-info">
+                            <h3>Void Walker #8</h3><a href="" class="comic-button btn-small btn-blue">Read
+                                Now</a>
+                        </div>
+                    </div>
+                    <div class="book-card" data-aos="fade-up" data-aos-delay="300"><img
+                            src="https://raw.githubusercontent.com/farazc60/Project-Images/refs/heads/main/book%20publishing/comic%20book/mystic-arts.png"
+                            class="book-cover">
+                        <div class="book-info">
+                            <h3>Mystic Arts #2</h3><a href="" class="comic-button btn-small btn-purple">Read
+                                Now</a>
+                        </div>
+                    </div>
+                    <div class="book-card" data-aos="fade-up" data-aos-delay="400"><img
+                            src="https://raw.githubusercontent.com/farazc60/Project-Images/refs/heads/main/book%20publishing/comic%20book/crimson-comet.png"
+                            class="book-cover">
+                        <div class="book-info">
+                            <h3>Crimson Comet #13</h3><a href="" class="comic-button btn-small btn-red">Read
+                                Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trending Comics Section -->
+        <section class="trending-comics-section halftone-bg" data-aos="fade-up">
+            <div class="container">
+                <div class="section-title" data-aos="fade-down">
+                    <h2 class="text-dark">Trending in the Universe</h2>
+                    <p>See what everyone is reading right now.</p>
+                </div>
+                <div class="books-grid">
+                    <div class="book-card" data-aos="zoom-in" data-aos-delay="100">
+                        <div class="trending-badge">HOT</div>
+                        <img src="https://raw.githubusercontent.com/farazc60/Project-Images/refs/heads/main/book%20publishing/comic%20book/galaxy-gliders.png"
+                            class="book-cover">
+                        <div class="book-info">
+                            <h3>Galaxy Gliders #5</h3><a href="" class="comic-button btn-small btn-orange">Read Now</a>
+                        </div>
+                    </div>
+                    <div class="book-card" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="trending-badge">HOT</div>
+                        <img src="https://raw.githubusercontent.com/farazc60/Project-Images/refs/heads/main/book%20publishing/comic%20book/crimson-comet.png"
+                            class="book-cover">
+                        <div class="book-info">
+                            <h3>Crimson Comet #12</h3><a href="" class="comic-button btn-small btn-red">Read
+                                Now</a>
+                        </div>
+                    </div>
+                    <div class="book-card" data-aos="zoom-in" data-aos-delay="300">
+                        <div class="trending-badge">HOT</div>
+                        <img src="https://raw.githubusercontent.com/farazc60/Project-Images/refs/heads/main/book%20publishing/comic%20book/cyber-souls.png"
+                            class="book-cover">
+                        <div class="book-info">
+                            <h3>Cyber Souls #3</h3><a href="" class="comic-button btn-small btn-green">Read
+                                Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Browse by Genre Section -->
+        <section class="genre-section" data-aos="fade-up">
+            <div class="container">
+                <div class="section-title" data-aos="fade-down">
+                    <h2 class="text-dark">Browse by Genre</h2>
+                    <p>Find your next favorite story.</p>
+                </div>
+                <div class="genre-grid">
+                    <a href="#" class="genre-card" data-aos="fade-up" data-aos-delay="100"><i data-lucide="rocket"
+                            style="color: #3b82f6;"></i>
+                        <h3>Sci-Fi</h3>
+                    </a>
+                    <a href="#" class="genre-card" data-aos="fade-up" data-aos-delay="200"><i data-lucide="swords"
+                            style="color: #7c3aed;"></i>
+                        <h3>Fantasy</h3>
+                    </a>
+                    <a href="#" class="genre-card" data-aos="fade-up" data-aos-delay="300"><i data-lucide="shield"
+                            style="color: #ef4444;"></i>
+                        <h3>Superhero</h3>
+                    </a>
+                    <a href="#" class="genre-card" data-aos="fade-up" data-aos-delay="400"><i data-lucide="heart"
+                            style="color: #ec4899;"></i>
+                        <h3>Romance</h3>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Premium Stats Section -->
+        <section class="stats-section" data-aos="fade-up">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-item" data-aos="fade-up" data-aos-delay="100">
+                        <i data-lucide="book-open"></i>
+                        <span class="stat-number" data-goal="10000">0</span>
+                        <h4>Comics Published</h4>
+                    </div>
+                    <div class="stat-item" data-aos="fade-up" data-aos-delay="200">
+                        <i data-lucide="users"></i>
+                        <span class="stat-number" data-goal="500">0</span>
+                        <h4>Active Creators</h4>
+                    </div>
+                    <div class="stat-item" data-aos="fade-up" data-aos-delay="300">
+                        <i data-lucide="globe"></i>
+                        <span class="stat-number" data-goal="99">0</span>
+                        <h4>Countries Reached</h4>
+                    </div>
+                    <div class="stat-item" data-aos="fade-up" data-aos-delay="400">
+                        <i data-lucide="coffee"></i>
+                        <span class="stat-number" data-goal="9999">0</span>
+                        <h4>Cups of Coffee Fueled</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials-section" data-aos="fade-up">
+            <div class="container">
+                <div class="section-title" data-aos="fade-down">
+                    <h2 class="text-dark">What Our Heroes Are Saying</h2>
+                </div>
+                <div class="testimonial-grid">
+                    <div class="review-card" data-aos="fade-up" data-aos-delay="100">
+                        <p>"I've found so many new favorite comics here. The variety is amazing!"</p>
+                        <h4>- Awesome Alice</h4>
+                    </div>
+                    <div class="review-card" data-aos="fade-up" data-aos-delay="200">
+                        <p>"As a creator, this platform is a dream. So easy to publish and connect with fans."</p>
+                        <h4>- Bold Bob</h4>
+                    </div>
+                    <div class="review-card" data-aos="fade-up" data-aos-delay="300">
+                        <p>"The best online comic reader, hands down. Looks great on my tablet!"</p>
+                        <h4>- Creative Carol</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Creator Spotlight Section -->
+        <section class="spotlight-section" data-aos="fade-up">
+            <div class="container">
+                <div class="spotlight-container-revised">
+                    <div class="spotlight-image-revised" data-aos="fade-right" data-aos-delay="200">
+                        <img src="https://raw.githubusercontent.com/farazc60/Project-Images/refs/heads/main/book%20publishing/comic%20book/vectra.png"
+                            alt="Artist Vectra">
+                    </div>
+                    <div class="spotlight-panel" data-aos="fade-left" data-aos-delay="400">
+                        <div class="spotlight-content-revised">
+                            <h2>Creator Spotlight: Vectra</h2>
+                            <p>This month, we're celebrating Vectra, the mastermind behind 'Crimson Comet'. Her stunning
+                                visuals and captivating storytelling have taken the community by storm. Check out her
+                                work and give her a follow!</p>
+                            <a href="#" class="comic-button btn-red">View Profile<span
+                                    class="effect-text">SEE!</span></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Artist CTA Section -->
+        <section class="artist-cta-section" data-aos="fade-up">
+            <div class="container">
+                <div class="artist-cta-container" data-aos="zoom-in">
+                    <img src="https://raw.githubusercontent.com/farazc60/Project-Images/refs/heads/main/book%20publishing/comic%20book/are-you-a-creator.png"
+                        alt="Comic art supplies" class="artist-cta-image">
+                    <div class="artist-cta-content">
+                        <h2>Are You a Creator?</h2>
+                        <p>Join our league of extraordinary artists and writers. Share your stories with a global
+                            audience and start earning from your passion today. Our platform provides all the tools you
+                            need to succeed.</p>
+                        <a href="" class="comic-button btn-yellow">Start Publishing<span
+                                class="effect-text">JOIN!</span></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <div class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Column 1: About -->
+                <div class="footer-column">
+                    <h3>About Comix</h3>
+                    <p>We create heroic, comic-inspired web templates that bring your stories to life with a BANG! Our
+                        mission is to make the web more vibrant and fun.</p>
+                </div>
+                <!-- Column 2: Quick Links -->
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <a href="">Home</a>
+                    <a href="">About Us</a>
+                    <a href="">Services</a>
+                    <a href="">Blog</a>
+                    <a href="">Contact</a>
+                </div>
+                <!-- Column 3: Contact Info -->
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                    <p>123 Hero Lane,<br>Metropolis, USA</p>
+                    <p>Email: contact@comix.com</p>
+                    <div class="footer-socials">
+                        <a href="#"><i data-lucide="facebook"></i></a>
+                        <a href="#"><i data-lucide="twitter"></i></a>
+                        <a href="#"><i data-lucide="instagram"></i></a>
+                    </div>
+                </div>
+                <!-- Column 4: Newsletter -->
+                <div class="footer-column">
+                    <h3>Newsletter</h3>
+                    <p>Get the latest updates and secret intel delivered to your inbox.</p>
+                    <input type="email" placeholder="Enter your email..." class="footer-newsletter-input">
+                </div>
+            </div>
+            <div class="footer-bottom">
+                © 2025 Comix Themes. All Rights Reserved. Designed with a POW! by <a
+                    href="https://www.codewithfaraz.com" target="_blank">CodeWithFaraz</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" aria-label="Back to Top"><i data-lucide="rocket"></i></button>
+
+    <!-- AOS Library Script -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+
+    <!-- Main Site Script -->
+    <script src="script.js"></script>
+</body>
+
+</html>
